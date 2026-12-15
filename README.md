@@ -1,0 +1,2 @@
+# CYCLEPULSE-360-SMART-BIKE-SHARING-ANALYTICS-Powerbi-Mini-Project-
+CyclePulse 360 is a Power BI dashboard designed to monitor bike-sharing station operations. The report brings together station-level indicators such as total stations, open and closed stations, total bike capacity, available bikes and available docks. It also compares station activity across cities, tracks station updates over time.
